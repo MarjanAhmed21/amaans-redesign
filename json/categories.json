@@ -1,0 +1,28 @@
+{
+  "categories": [
+    {
+      "title": "Women",
+      "image": "images/women.jpg",
+      "description": "Elegant sarees, lehengas & suits",
+      "link": "#women"
+    },
+    {
+      "title": "Men",
+      "image": "images/men.jpg",
+      "description": "Sherwanis & formal wear",
+      "link": "#men"
+    },
+    {
+      "title": "Kids",
+      "image": "images/kids.jpg",
+      "description": "Traditional & modern outfits",
+      "link": "#kids"
+    },
+    {
+      "title": "Accessories",
+      "image": "images/accessories.jpg",
+      "description": "Perfect finishing touches",
+      "link": "#accessories"
+    }
+  ]
+}

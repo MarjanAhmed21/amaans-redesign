@@ -1,0 +1,40 @@
+{
+  "slides": [
+    {
+      "tag": "Women's Collection",
+      "title": "Elegant Styles for Every Occasion",
+      "image": "images/slider1.png",
+      "buttons": [
+        { "text": "New Arrivals", "link": "#" },
+        { "text": "Best Sellers", "link": "#" }
+      ]
+    },
+    {
+      "tag": "Men's Collection",
+      "title": "Classic Sherwanis & Formal Wear",
+      "image": "images/slider3.png",
+      "buttons": [
+        { "text": "Shop Sherwanis", "link": "#" },
+        { "text": "View Collection", "link": "#" }
+      ]
+    },
+    {
+      "tag": "Kids Collection",
+      "title": "Traditional Wear for Little Ones",
+      "image": "images/kids-collection.jpg",
+      "buttons": [
+        { "text": "Shop Kids", "link": "#" },
+        { "text": "Latest Styles", "link": "#" }
+      ]
+    },
+    {
+      "tag": "Visit Our Store",
+      "title": "Visit Our Boutique in Oldham",
+      "image": "images/store.jpg",
+      "buttons": [
+        { "text": "Visit Us", "link": "#" },
+        { "text": "Contact Us", "link": "#" }
+      ]
+    }
+  ]
+}

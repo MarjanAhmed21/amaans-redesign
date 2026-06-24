@@ -1,0 +1,192 @@
+{
+  "hero": [
+    {
+    "tag": "Women's Collection",
+    "title": "Elegant Styles for Every Occasion",
+    "image": "images/slider1.png",
+
+    "desktop": {
+        "objectPosition": "0px 0px",
+        "zoom": "1"
+    },
+
+    "mobile": {
+        "objectPosition": "-10px 40px",
+        "zoom": "1.3"
+    },
+
+    "textAlign": "right",
+
+    "buttons": [
+        { "text": "New Arrivals", "link": "#" },
+        { "text": "Best Sellers", "link": "#" }
+    ]
+    },
+    {
+      "tag": "Men's Collection",
+      "title": "Classic Sherwanis & Formal Wear",
+      "image": "images/slider3.png",
+
+      "desktop": {
+        "objectPosition": "0px 0px",
+        "zoom": "1",
+        "flip": true
+    },
+
+    "mobile": {
+        "objectPosition": "-40px 60px",
+        "zoom": "1.3",
+        "flip": true
+    },
+
+      "buttons": [
+        { "text": "Shop Sherwanis", "link": "#" },
+        { "text": "View Collection", "link": "#" }
+      ]
+    },
+    {
+      "tag": "Kids Collection",
+      "title": "Traditional Wear for Little Ones",
+      "image": "images/kids-collection.png",
+
+      "desktop": {
+        "objectPosition": "0px 0px",
+        "zoom": "1"
+    },
+
+    "mobile": {
+        "objectPosition": "-60px 0px",
+        "zoom": "1"
+    },
+
+    "textAlign": "right",
+
+      "buttons": [
+        { "text": "Shop Kids", "link": "#" },
+        { "text": "Latest Styles", "link": "#" }
+      ]
+    },
+    {
+      "tag": "Visit Our Store",
+      "title": "Visit Our Boutique in Oldham",
+      "image": "images/ArmaansStore.jpg",
+
+      "desktop": {
+        "objectPosition": "0px -200px",
+        "zoom": "1"
+    },
+
+    "mobile": {
+        "objectPosition": "-10px 40px",
+        "zoom": "1.3"
+    },
+
+    "textAlign": "center",
+
+
+      "buttons": [
+        { "text": "Visit Us", "link": "#" },
+        { "text": "Contact Us", "link": "#" }
+      ]
+    }
+  ],
+
+  "categories": [
+    {
+        "title": "Women",
+        "image": "images/womanicon.png",
+        "description": "Elegant sarees, lehengas & suits",
+        "link": "#women",
+
+    "desktop": {
+          "objectPosition": "35% 20%",
+        "zoom": "1"
+        },
+
+    "mobile": {
+          "objectPosition": "35% 20%",
+        "zoom": "1.25"
+        }
+    },
+    {
+      "title": "Men",
+      "image": "images/menicon.png",
+      "description": "Sherwanis & formal wear",
+      "link": "#men",
+
+    "desktop": {
+        "objectPosition": "0px 0px",
+        "zoom": "1"
+        },
+
+    "mobile": {
+        "objectPosition": "0px -20px",
+        "zoom": "1.1"
+        }
+    },
+    {
+      "title": "Kids",
+      "image": "images/kid-category.png",
+      "description": "Traditional & modern outfits",
+      "link": "#kids",
+
+    "desktop": {
+        "objectPosition": "0px 0px",
+        "zoom": "1"
+        },
+
+    "mobile": {
+        "objectPosition": "0% 10%",
+        "zoom": "1.1"
+        }
+    },
+    {
+      "title": "Accessories",
+      "image": "images/accessoriesicon.jpg",
+      "description": "Perfect finishing touches",
+      "link": "#accessories",
+
+    "desktop": {
+        "objectPosition": "0px 0px",
+        "zoom": "1"
+        },
+
+    "mobile": {
+        "objectPosition": "0px 0px",
+        "zoom": "1.2"
+        }
+    }
+  ],
+
+  "bestSellers": [
+
+  {
+    "name": "Bridal Lehenga",
+    "price": "£299",
+    "image": "images/best-sellers/lehenga1.jpg",
+    "link": "women.html"
+  },
+
+  {
+    "name": "Men's Sherwani",
+    "price": "£179",
+    "image": "images/best-sellers/sherwani1.jpg",
+    "link": "men.html"
+  },
+
+  {
+    "name": "Girls Party Dress",
+    "price": "£69",
+    "image": "images/best-sellers/girls1.jpg",
+    "link": "kids.html"
+  },
+
+  {
+    "name": "Designer Saree",
+    "price": "£149",
+    "image": "images/best-sellers/saree1.jpg",
+    "link": "women.html"
+  }
+
+]
+}

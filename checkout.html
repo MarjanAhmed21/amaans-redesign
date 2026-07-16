@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Amaan's House of Fashion</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ================= STICKY HEADER ================= -->
+<div class="sticky-header">
+
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    <p>✨ New Arrivals In Store Now | Visit Us in Oldham | WhatsApp Orders Available</p>
+  </div>
+
+  <!-- MAIN HEADER -->
+  <header class="header">
+
+    <div class="header-top">
+
+      <!-- LOGO -->
+      <div class="logo">
+        <img src="images/logo-transparent.png" alt="Amaan's House of Fashion">
+      </div>
+
+      <!-- SEARCH -->
+      <div class="search-container">
+        <input type="text" placeholder="Search sarees, suits, lehengas...">
+      </div>
+
+        <!-- BASKET -->
+       <div class="basket-icon">
+    <button id="basketButton">
+        🛒
+        <span id="basket-count">0</span>
+    </button>
+</div>
+
+      <!-- CONTACT -->
+      <div class="header-actions">
+        <a href="contact.html" class="contact-btn">Contact Us</a>
+      </div>
+
+      <!-- MOBILE MENU BUTTON -->
+      <button class="menu-toggle" id="menu-toggle">☰</button>
+
+    </div>
+
+    <!-- OVERLAY -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobile-menu">
+      <button class="close-menu" id="close-menu">✕</button>
+
+      <a href="index.html">Home</a>
+      <a href="womens.html">Women</a>
+      <a href="mens.html">Men</a>
+      <a href="kids.html">Kids</a>
+      <a href="new-arrivals.html">New Arrivals</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+
+    <!-- DESKTOP NAV -->
+    <nav class="nav-bar">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="womens.html">Women</a></li>
+        <li><a href="mens.html">Men</a></li>
+        <li><a href="kids.html">Kids</a></li>
+        <li><a href="new-arrivals.html">New Arrivals</a></li>
+        <li><a href="about.html">About Us</a></li>
+      </ul>
+    </nav>
+
+    <div class="basket-icon">
+   
+</div>
+  
+</div>
+
+
+<main class="checkout-page">
+
+<h1 class="checkout-title">Choose your preferred delivery option</h1>
+
+<div class="checkout-layout">
+
+
+ <!-- LEFT SIDE -->
+
+<section class="checkout-form">
+
+
+<h2>Customer Details</h2>
+
+
+<input 
+type="text"
+id="customer-name"
+placeholder="Full Name">
+
+
+<input 
+type="email"
+id="customer-email"
+placeholder="Email Address">
+
+
+<input 
+type="tel"
+id="customer-phone"
+placeholder="Phone Number">
+
+
+
+<h2>Delivery Option</h2>
+
+
+<div class="checkout-tabs">
+
+<button class="checkout-tab active" data-tab="delivery">
+Home Delivery
+</button>
+
+
+<button class="checkout-tab" data-tab="collect">
+Click & Collect
+</button>
+
+</div>
+
+
+
+<!-- HOME DELIVERY -->
+
+<div class="checkout-tab-content active" id="delivery">
+
+
+<h3>Delivery Address</h3>
+
+
+<input 
+type="text"
+placeholder="House Number & Street">
+
+
+<input 
+type="text"
+placeholder="Town">
+
+
+<input 
+type="text"
+placeholder="Postcode">
+
+
+
+<h3>Billing Address</h3>
+
+
+<input 
+type="text"
+placeholder="Billing Address">
+
+
+<input 
+type="text"
+placeholder="Town">
+
+
+<input 
+type="text"
+placeholder="Postcode">
+
+
+</div>
+
+
+
+
+
+<!-- CLICK AND COLLECT -->
+
+
+<div class="checkout-tab-content" id="collect">
+
+
+<h3>Collect From</h3>
+
+
+<div class="store-details">
+
+<h4>
+Amaan's House of Fashion
+</h4>
+
+<p>
+Oldham, Greater Manchester
+</p>
+
+<p>
+Opening Hours:
+Monday - Sunday
+</p>
+
+</div>
+
+
+
+<h3>Billing Address</h3>
+
+
+<input 
+type="text"
+placeholder="Billing Address">
+
+
+<input 
+type="text"
+placeholder="Town">
+
+
+<input 
+type="text"
+placeholder="Postcode">
+
+
+</div>
+
+
+<section class="payment-section">
+
+
+<h2>Payment</h2>
+
+
+<label class="payment-option">
+
+<input type="radio" name="payment">
+
+Credit / Debit Card
+
+</label>
+
+
+
+<label class="payment-option">
+
+<input type="radio" name="payment">
+
+PayPal
+
+</label>
+
+
+</section>
+
+
+
+<h2>Order Notes</h2>
+
+<textarea 
+id="checkout-notes"
+placeholder="Any special requests?">
+</textarea>
+
+
+</section>
+
+
+
+
+ <!-- RIGHT SIDE -->
+
+<section class="checkout-summary">
+
+
+<!-- MOBILE COLLAPSED HEADER -->
+
+<div class="mobile-order-toggle">
+
+    <div class="mobile-product-images" id="mobile-product-images">
+    </div>
+
+
+    <div class="mobile-order-info">
+
+        <p>
+            Total
+        </p>
+
+        <span id="mobile-item-count">
+            0 items
+        </span>
+
+    </div>
+
+
+    <strong id="mobile-total">
+        £0.00
+    </strong>
+
+
+    <span class="expand-arrow">
+        ▼
+    </span>
+
+</div>
+
+
+
+
+<!-- ORDER CONTENT -->
+
+
+<div class="mobile-summary-content" id="mobileSummaryContent">
+
+
+<h2>Your Order</h2>
+
+
+<div id="checkout-items"></div>
+
+
+<hr>
+
+
+<h3>
+Total:
+<span id="checkout-total">
+£0.00
+</span>
+</h3>
+
+</div>
+
+<button id="place-order-desktop" class="place-order-btn">
+        Place Order
+    </button>
+
+
+</section>
+
+    <button id="place-order-mobile" class="place-order-btn">
+        Place Order
+    </button>
+
+
+</div>
+
+</main>
+
+<script src="scripts/checkout.js"></script>
+
+</body>
+

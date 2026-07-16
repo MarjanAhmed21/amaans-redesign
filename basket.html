@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Amaan's House of Fashion</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ================= STICKY HEADER ================= -->
+<div class="sticky-header">
+
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    <p>✨ New Arrivals In Store Now | Visit Us in Oldham | WhatsApp Orders Available</p>
+  </div>
+
+  <!-- MAIN HEADER -->
+  <header class="header">
+
+    <div class="header-top">
+
+      <!-- LOGO -->
+      <div class="logo">
+        <img src="images/logo-transparent.png" alt="Amaan's House of Fashion">
+      </div>
+
+      <!-- SEARCH -->
+      <div class="search-container">
+        <input type="text" placeholder="Search sarees, suits, lehengas...">
+      </div>
+
+        <!-- BASKET -->
+       <div class="basket-icon">
+    <button id="basketButton">
+        🛒
+        <span id="basket-count">0</span>
+    </button>
+</div>
+
+      <!-- CONTACT -->
+      <div class="header-actions">
+        <a href="contact.html" class="contact-btn">Contact Us</a>
+      </div>
+
+      <!-- MOBILE MENU BUTTON -->
+      <button class="menu-toggle" id="menu-toggle">☰</button>
+
+    </div>
+
+    <!-- OVERLAY -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobile-menu">
+      <button class="close-menu" id="close-menu">✕</button>
+
+      <a href="index.html">Home</a>
+      <a href="womens.html">Women</a>
+      <a href="mens.html">Men</a>
+      <a href="kids.html">Kids</a>
+      <a href="new-arrivals.html">New Arrivals</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+
+    <!-- DESKTOP NAV -->
+    <nav class="nav-bar">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="womens.html">Women</a></li>
+        <li><a href="mens.html">Men</a></li>
+        <li><a href="kids.html">Kids</a></li>
+        <li><a href="new-arrivals.html">New Arrivals</a></li>
+        <li><a href="about.html">About Us</a></li>
+      </ul>
+    </nav>
+
+    <div class="basket-icon">
+   
+</div>
+  
+</div>
+
+
+
+<!-- ================= BASKET PAGE ================= -->
+
+<main class="basket-page">
+
+    <div class="basket-page-header">
+
+        <h1>Your Shopping Basket</h1>
+
+
+    </div>
+
+    <div class="basket-layout">
+
+        <!-- LEFT SIDE -->
+        <section class="basket-products">
+
+            <div id="basket-container">
+
+                <!-- Products inserted by basket.js -->
+
+            </div>
+
+        </section>
+
+
+        <!-- RIGHT SIDE -->
+        <aside class="basket-summary">
+
+            <div class="summary-card">
+
+                <h2>Order Summary</h2>
+
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="basket-subtotal">£0.00</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Delivery</span>
+                    <span>FREE</span>
+                </div>
+
+                <hr>
+
+                <div class="summary-total">
+                    <span>Total</span>
+                    <span id="basket-total">£0.00</span>
+                </div>
+
+                 <!-- ORDER NOTES -->
+
+    <section class="order-notes">
+
+        <h2>Order Notes</h2>
+
+        <textarea
+            id="order-notes"
+            placeholder="Any special requests? (Optional)"></textarea>
+    </section>
+
+    <!-- COUPON -->
+
+    <section class="coupon-section">
+
+        <h2>Coupon Code</h2>
+
+        <div class="coupon-box">
+
+            <input
+                type="text"
+                id="coupon"
+                placeholder="Enter coupon">
+
+            <button id="applyCoupon">
+                Apply
+            </button>
+
+        </div>
+
+    </section>
+
+                <button id="checkout-btn">
+                    Proceed to Checkout
+                </button>
+
+            </div>
+
+        </aside>
+
+    </div>
+
+   
+
+</main>
+
+<script src="scripts/basket.js"></script>
+
+</body>
+</html>

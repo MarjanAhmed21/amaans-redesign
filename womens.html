@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Amaan's House of Fashion</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ================= STICKY HEADER ================= -->
+<div class="sticky-header">
+
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    <p>✨ New Arrivals In Store Now | Visit Us in Oldham | WhatsApp Orders Available</p>
+  </div>
+
+  <!-- MAIN HEADER -->
+  <header class="header">
+
+    <div class="header-top">
+
+      <!-- LOGO -->
+      <div class="logo">
+        <img src="images/logo-transparent.png" alt="Amaan's House of Fashion">
+      </div>
+
+      <!-- SEARCH -->
+      <div class="search-container">
+        <input type="text" placeholder="Search sarees, suits, lehengas...">
+      </div>
+
+      <!-- BASKET -->
+       <div class="basket-icon">
+    <button id="basketButton">
+        🛒
+        <span id="basket-count">0</span>
+    </button>
+</div>
+
+      <!-- CONTACT -->
+      <div class="header-actions">
+        <a href="contact.html" class="contact-btn">Contact Us</a>
+      </div>
+
+      <!-- MOBILE MENU BUTTON -->
+      <button class="menu-toggle" id="menu-toggle">☰</button>
+
+    </div>
+
+    <!-- OVERLAY -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobile-menu">
+      <button class="close-menu" id="close-menu">✕</button>
+
+      <a href="index.html">Home</a>
+      <a href="womens.html">Women</a>
+      <a href="mens.html">Men</a>
+      <a href="kids.html">Kids</a>
+      <a href="new-arrivals.html">New Arrivals</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+
+    <!-- DESKTOP NAV -->
+    <nav class="nav-bar">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="womens.html">Women</a></li>
+        <li><a href="mens.html">Men</a></li>
+        <li><a href="kids.html">Kids</a></li>
+        <li><a href="new-arrivals.html">New Arrivals</a></li>
+        <li><a href="about.html">About Us</a></li>
+      </ul>
+    </nav>
+
+
+  </header>
+</div>
+
+<!-- HERO -->
+<section class="category-hero">
+
+  <div class="category-overlay"></div>
+
+  <div class="category-content">
+    <p>Home / Women</p>
+    <h1>Women's Collection</h1>
+  </div>
+
+</section>
+
+
+<!-- FILTER BAR -->
+
+<section class="product-toolbar">
+
+  <button id="openFilters" class="filter-btn">
+    ☰ Filters
+  </button>
+
+  <select class="sort-dropdown">
+    <option>Newest</option>
+    <option>Price: Low to High</option>
+    <option>Price: High to Low</option>
+    <option>A-Z</option>
+  </select>
+
+</section>
+
+
+<!-- PRODUCTS -->
+
+<section class="products-section">
+
+    <div id="products-grid"></div>
+
+</section>
+
+<div class="filter-sidebar" id="filterSidebar">
+
+    <button class="close-filter">
+        ✕
+    </button>
+
+    <h2>Filters</h2>
+
+    <h3>Category</h3>
+
+    <label><input type="checkbox" value="saree"> Sarees</label>
+<label><input type="checkbox" value="lehenga"> Lehengas</label>
+<label><input type="checkbox" value="suit"> Suits</label>
+<label><input type="checkbox" value="dress"> Dresses</label>
+
+</div>
+
+<div class="filter-overlay"></div>
+
+
+<!-- Basket Overlay -->
+<div class="basket-overlay" id="basketOverlay"></div>
+
+<!-- Basket Sidebar -->
+<aside class="basket-sidebar" id="basketSidebar">
+
+    <div class="basket-header">
+        <h2>Your Basket</h2>
+        <button id="closeBasket">&times;</button>
+    </div>
+
+    <div class="basket-items" id="basketItems">
+
+        <p class="empty-basket">
+            Your basket is empty.
+        </p>
+
+    </div>
+
+    <div class="basket-footer">
+
+        <h3>
+            Total:
+            <span id="basketTotal">£0.00</span>
+        </h3>
+
+        <button id="checkoutBtn">
+            Proceed to Checkout
+        </button>
+
+    </div>
+
+</aside>
+
+<footer>
+  <!-- Same footer --> 
+</footer>
+
+<script src="scripts/womens.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Amaan's House of Fashion</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ================= STICKY HEADER ================= -->
+<div class="sticky-header">
+
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    <p>✨ New Arrivals In Store Now | Visit Us in Oldham | WhatsApp Orders Available</p>
+  </div>
+
+  <!-- MAIN HEADER -->
+  <header class="header">
+
+    <div class="header-top">
+
+      <!-- LOGO -->
+      <div class="logo">
+        <img src="images/logo-transparent.png" alt="Amaan's House of Fashion">
+      </div>
+
+      <!-- SEARCH -->
+      <div class="search-container">
+        <input type="text" placeholder="Search sarees, suits, lehengas...">
+      </div>
+
+      <!-- BASKET -->
+       <div class="basket-icon">
+    <button id="basketButton">
+        🛒
+        <span id="basket-count">0</span>
+    </button>
+</div>
+
+      <!-- CONTACT -->
+      <div class="header-actions">
+        <a href="contact.html" class="contact-btn">Contact Us</a>
+      </div>
+
+      <!-- MOBILE MENU BUTTON -->
+      <button class="menu-toggle" id="menu-toggle">☰</button>
+
+    </div>
+
+    <!-- OVERLAY -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobile-menu">
+      <button class="close-menu" id="close-menu">✕</button>
+
+      <a href="index.html">Home</a>
+      <a href="womens.html">Women</a>
+      <a href="mens.html">Men</a>
+      <a href="kids.html">Kids</a>
+      <a href="new-arrivals.html">New Arrivals</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+
+    <!-- DESKTOP NAV -->
+    <nav class="nav-bar">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="womens.html">Women</a></li>
+        <li><a href="mens.html">Men</a></li>
+        <li><a href="kids.html">Kids</a></li>
+        <li><a href="new-arrivals.html">New Arrivals</a></li>
+        <li><a href="about.html">About Us</a></li>
+      </ul>
+    </nav>
+
+  </header>
+</div>
+
+
+<!-- PRODUCT DETAILS -->
+
+<section class="product-page">
+
+  <div class="product-image">
+    <img id="productImage" src="" alt="">
+  </div>
+
+  <div class="product-details">
+
+    <p class="breadcrumb">
+      Home / Women
+    </p>
+
+    <h1 id="productName"></h1>
+
+    <div class="product-price" id="productPrice"></div>
+
+    <p id="productDescription"></p>
+
+    <button id="addToBasketBtn" class="basket-btn">
+      Add to Basket
+    </button>
+
+  </div>
+
+</section>
+
+
+
+<!-- Basket Overlay -->
+<div class="basket-overlay" id="basketOverlay"></div>
+
+<!-- Basket Sidebar -->
+<aside class="basket-sidebar" id="basketSidebar">
+
+    <div class="basket-header">
+        <h2>Your Basket</h2>
+        <button id="closeBasket">&times;</button>
+    </div>
+
+    <div class="basket-items" id="basketItems">
+
+        <p class="empty-basket">
+            Your basket is empty.
+        </p>
+
+    </div>
+
+    <div class="basket-footer">
+
+        <h3>
+            Total:
+            <span id="basketTotal">£0.00</span>
+        </h3>
+
+        <button id="checkoutBtn">
+            Proceed to Checkout
+        </button>
+
+    </div>
+
+</aside>
+
+<script src="scripts/productPage.js"></script>
+
+</body>
+</html>

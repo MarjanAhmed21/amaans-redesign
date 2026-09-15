@@ -1,7 +1,32 @@
+/* =========================
+   MOBILE MENU
+========================= */
+
+const isMobile = window.innerWidth <= 800;
+const menuToggle = document.getElementById("menu-toggle");
+const mobileMenu = document.getElementById("mobile-menu");
+const closeMenu = document.getElementById("close-menu");
+const overlay = document.getElementById("overlay");
+
+menuToggle?.addEventListener("click", () => {
+  mobileMenu.classList.add("active");
+  overlay.classList.add("active");
+});
+
+function closeNav() {
+  mobileMenu.classList.remove("active");
+  overlay.classList.remove("active");
+}
+
+closeMenu?.addEventListener("click", closeNav);
+overlay?.addEventListener("click", closeNav);
+
+
+
 const grid = document.getElementById("products-grid");
 
 const sidebar = document.getElementById("filterSidebar");
-const overlay = document.querySelector(".filter-overlay");
+const filteroverlay = document.querySelector(".filter-overlay");
 const openFilters = document.getElementById("openFilters");
 const closeFilters = document.querySelector(".close-filter");
 
@@ -13,16 +38,16 @@ const checkboxes = document.querySelectorAll(".filter-sidebar input[type=checkbo
 // open sidebar
 openFilters.addEventListener("click", () => {
   sidebar.classList.add("active");
-  overlay.classList.add("active");
+  filteroverlay.classList.add("active");
 });
 
 // close sidebar
 closeFilters.addEventListener("click", closeSidebar);
-overlay.addEventListener("click", closeSidebar);
+filteroverlay.addEventListener("click", closeSidebar);
 
 function closeSidebar() {
   sidebar.classList.remove("active");
-  overlay.classList.remove("active");
+  filteroverlay.classList.remove("active");
 }
 
 let products = [];

@@ -151,17 +151,48 @@ Click & Collect
 
 <input 
 type="text"
+id="delivery-address"
 placeholder="House Number & Street">
 
 
 <input 
 type="text"
+id="delivery-town"
 placeholder="Town">
 
 
 <input 
 type="text"
+id="delivery-postcode"
 placeholder="Postcode">
+
+
+<section class="payment-section">
+
+
+<h2>Payment</h2>
+
+
+<label class="payment-option">
+
+<input type="radio" name="payment" value="Card">
+
+Credit / Debit Card
+
+</label>
+
+
+ 
+<label class="payment-option">
+
+<input type="radio" name="payment" value="Paypal">
+
+PayPal
+
+</label>
+
+
+</section>
 
 
 
@@ -170,16 +201,19 @@ placeholder="Postcode">
 
 <input 
 type="text"
+id="billing-address"
 placeholder="Billing Address">
 
 
 <input 
 type="text"
+id="billing-town"
 placeholder="Town">
 
 
 <input 
 type="text"
+id="billing-postcode"
 placeholder="Postcode">
 
 
@@ -215,29 +249,6 @@ Monday - Sunday
 
 </div>
 
-
-
-<h3>Billing Address</h3>
-
-
-<input 
-type="text"
-placeholder="Billing Address">
-
-
-<input 
-type="text"
-placeholder="Town">
-
-
-<input 
-type="text"
-placeholder="Postcode">
-
-
-</div>
-
-
 <section class="payment-section">
 
 
@@ -267,6 +278,30 @@ PayPal
 
 
 
+<h3>Billing Address</h3>
+
+
+<input 
+type="text"
+placeholder="Billing Address">
+
+
+<input 
+type="text"
+placeholder="Town">
+
+
+<input 
+type="text"
+placeholder="Postcode">
+
+
+</div>
+
+
+
+
+
 <h2>Order Notes</h2>
 
 <textarea 
@@ -287,20 +322,15 @@ placeholder="Any special requests?">
 
 <!-- MOBILE COLLAPSED HEADER -->
 
-<div class="mobile-order-toggle">
-
-    <div class="mobile-product-images" id="mobile-product-images">
-    </div>
+<div class="mobile-order-toggle top-toggle">
 
 
-    <div class="mobile-order-info">
+    <div class="top-summary-title">
 
-        <p>
-            Total
-        </p>
+        Order Summary
 
-        <span id="mobile-item-count">
-            0 items
+        <span class="expand-arrow">
+            ▲
         </span>
 
     </div>
@@ -310,10 +340,6 @@ placeholder="Any special requests?">
         £0.00
     </strong>
 
-
-    <span class="expand-arrow">
-        ▼
-    </span>
 
 </div>
 
@@ -328,18 +354,30 @@ placeholder="Any special requests?">
 
 <h2>Your Order</h2>
 
-
 <div id="checkout-items"></div>
-
 
 <hr>
 
+<div class="coupon-box">
+
+    <input
+        type="text"
+        class="coupon-input"
+        placeholder="Discount code">
+
+    <button class="apply-coupon-btn">
+        Apply
+    </button>
+
+</div>
+
+<hr>
 
 <h3>
-Total:
-<span id="checkout-total">
-£0.00
-</span>
+    Total:
+    <span id="checkout-total">
+        £0.00
+    </span>
 </h3>
 
 </div>
@@ -348,12 +386,73 @@ Total:
         Place Order
     </button>
 
-
 </section>
 
-    <button id="place-order-mobile" class="place-order-btn">
-        Place Order
+<div class="mobile-bottom-summary">
+
+    <div class="mobile-order-toggle bottom-toggle">
+
+        <div class="mobile-product-images" id="mobile-bottom-product-images">
+        </div>
+
+        <div class="mobile-order-info">
+
+            <p>Total</p>
+
+            <span id="mobile-bottom-item-count">
+                0 items
+            </span>
+
+        </div>
+
+        <strong id="mobile-bottom-total">
+            £0.00
+        </strong>
+
+        <span class="expand-arrow bottom-arrow">
+            ▼
+        </span>
+
+    </div>
+
+    <div class="mobile-bottom-content">
+
+        <h2>Your Order</h2>
+
+<div id="checkout-items-bottom"></div>
+
+<hr>
+
+<div class="coupon-box">
+
+    <input
+        type="text"
+        class="coupon-input"
+        placeholder="Discount code">
+
+    <button class="apply-coupon-btn">
+        Apply
     </button>
+
+</div>
+
+<hr>
+
+<h3>
+    Total:
+    <span id="checkout-total-bottom">
+        £0.00
+    </span>
+</h3>
+
+    </div>
+
+</div>
+
+
+<button id="place-order-mobile" class="place-order-btn">
+    Place Order
+</button>
 
 
 </div>
@@ -361,6 +460,7 @@ Total:
 </main>
 
 <script src="scripts/checkout.js"></script>
+<script src="scripts/main.js"></script>
 
 </body>
 

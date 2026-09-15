@@ -92,6 +92,133 @@ app.delete("/products/:id", async (req, res) => {
   res.json({ message: "Deleted" });
 });
 
+
+// Add order
+app.post("/orders", async (req, res) => {
+
+  try {
+
+    const {
+      customer,
+      deliveryType,
+      deliveryAddress,
+      billingAddress,
+      payment,
+      notes,
+      items,
+      total
+    } = req.body;
+
+
+    // 1. Create the order
+    const orderResult = await pool.query(
+      `INSERT INTO orders
+      (
+        customer_name,
+        customer_email,
+        customer_phone,
+        delivery_type,
+        payment_method,
+        notes,
+        total
+      )
+      VALUES ($1, $2, $3, $4, $5, $6, $7)
+      RETURNING id`,
+      [
+        customer.name,
+        customer.email,
+        customer.phone,
+        deliveryType,
+        payment,
+        notes,
+        total
+      ]
+    );
+
+
+    const orderId = orderResult.rows[0].id;
+
+
+    // 2. Add each product to order_items
+    for (const item of items) {
+
+      await pool.query(
+        `INSERT INTO order_items
+        (
+          order_id,
+          product_id,
+          product_name,
+          price,
+          quantity
+        )
+        VALUES ($1, $2, $3, $4, $5)`,
+        [
+          orderId,
+          item.id,
+          item.name,
+          item.price,
+          item.quantity
+        ]
+      );
+
+    }
+
+
+    // 3. Send success response
+    res.json({
+      success: true,
+      message: "Order placed successfully!",
+      orderId: orderId
+    });
+
+
+  } catch (error) {
+
+    console.error("Order error:", error);
+
+    res.status(500).json({
+      success: false,
+      message: "Failed to place order"
+    });
+
+  }
+
+});
+
+
+// Get all orders
+app.get("/orders", async (req, res) => {
+
+  try {
+
+    const result = await pool.query(`
+      SELECT *
+      FROM orders
+      ORDER BY created_at DESC
+    `);
+
+    res.json(result.rows);
+
+  } catch (error) {
+
+    console.error(error);
+
+    res.status(500).json({
+      message: "Failed to fetch orders"
+    });
+
+  }
+
+});
+
+
+
+
+
+
+
+
+
 const PORT = 3000;
 
 app.listen(PORT, () => {
